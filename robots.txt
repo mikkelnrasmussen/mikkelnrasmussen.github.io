@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mikkelnrasmussen.github.io/sitemap.xml
